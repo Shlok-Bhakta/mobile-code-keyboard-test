@@ -10,7 +10,7 @@ xcodebuild \
   -configuration Release \
   -sdk iphoneos \
   -destination 'generic/platform=iOS' \
-  -derivedDataPath "$GALA_BUILD_DIR/DerivedData" \
+  -derivedDataPath "$GALA_BUILD_DIR/DerivedData" -packageCachePath "$GALA_BUILD_DIR/SwiftPM" \
   CODE_SIGNING_ALLOWED=NO \
   CODE_SIGNING_REQUIRED=NO \
   CODE_SIGN_IDENTITY="" \
